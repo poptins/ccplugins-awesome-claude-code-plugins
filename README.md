@@ -324,6 +324,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [social-vision](./plugins/social-vision)
 - [x-skills](https://github.com/sergebulaev/x-skills)
 - [yaohe](./plugins/yaohe)
+- [Poptin for Claude Code](https://github.com/Poptin-LTD/Poptin-MCP/tree/main/plugins/claude) - Draft email marketing campaigns, preview audience segments, and compare popup and form conversions using Poptin’s hosted OAuth connector.
 
 ### Project & Product Management
 - [bleu](https://github.com/Nirvaan05/Bleu-plugin)

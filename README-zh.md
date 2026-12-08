@@ -200,6 +200,7 @@
 - [tiktok-strategist](./plugins/tiktok-strategist)
 - [twitter-engager](./plugins/twitter-engager)
 - [yaohe](./plugins/yaohe)
+- [Poptin for Claude Code](https://github.com/Poptin-LTD/Poptin-MCP/tree/main/plugins/claude) - 在 Claude Code 中起草营销邮件、预览受众分组，并比较弹窗与表单的转化效果，通过 Poptin OAuth 连接账户。
 
 ### 项目与产品管理
 - [discuss](./plugins/discuss)
